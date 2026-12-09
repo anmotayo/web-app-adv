@@ -51,6 +51,7 @@ import { SavingsDocumentsTabComponent } from './savings-account-view/savings-doc
 import { NotesTabComponent } from './savings-account-view/notes-tab/notes-tab.component';
 import { DatatableTransactionTabComponent } from './savings-account-view/transactions/view-transaction/datatable-transaction-tab/datatable-transaction-tab.component';
 import { SavingsTransactionGeneralTabComponent } from './savings-account-view/transactions/view-transaction/savings-transaction-general-tab/savings-transaction-general-tab.component';
+import { SavingsTransactionDetailsTabComponent } from './savings-account-view/transactions/view-transaction/savings-transaction-details-tab/savings-transaction-details-tab.component';
 import { SavingsTransactionDatatableTabComponent } from './savings-account-view/transactions/view-transaction/savings-transaction-datatable-tab/savings-transaction-datatable-tab.component';
 import { GeneralTabComponent } from './savings-account-view/general-tab/general-tab.component';
 import { SavingsActiveClientMembersComponent } from './savings-account-stepper/savings-active-client-members/savings-active-client-members.component';
@@ -109,6 +110,7 @@ import { SavingsActiveClientMembersComponent } from './savings-account-stepper/s
     NotesTabComponent,
     DatatableTransactionTabComponent,
     SavingsTransactionGeneralTabComponent,
+    SavingsTransactionDetailsTabComponent,
     SavingsTransactionDatatableTabComponent,
     GeneralTabComponent,
     SavingsActiveClientMembersComponent

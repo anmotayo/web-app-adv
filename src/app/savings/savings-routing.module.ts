@@ -42,6 +42,7 @@ import { NotesTabComponent } from './savings-account-view/notes-tab/notes-tab.co
 import { SavingNotesResolver } from './common-resolvers/saving-notes.resolver';
 import { SavingDocumentsResolver } from './common-resolvers/saving-documents.resolver';
 import { SavingsTransactionGeneralTabComponent } from './savings-account-view/transactions/view-transaction/savings-transaction-general-tab/savings-transaction-general-tab.component';
+import { SavingsTransactionDetailsTabComponent } from './savings-account-view/transactions/view-transaction/savings-transaction-details-tab/savings-transaction-details-tab.component';
 import { GeneralTabComponent } from './savings-account-view/general-tab/general-tab.component';
 
 /** Savings Routes */
@@ -167,6 +168,10 @@ const routes: Routes = [
                 resolve: {
                   savingsAccountTransaction: SavingsAccountTransactionResolver
                 }
+              },
+              {
+                path: 'transaction-details',
+                component: SavingsTransactionDetailsTabComponent
               },
               {
                 path: 'datatables',

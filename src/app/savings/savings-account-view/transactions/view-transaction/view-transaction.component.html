@@ -9,6 +9,16 @@
     >
       {{ 'labels.heading.General' | translate }}
     </a>
+    <a
+      mat-tab-link
+      [routerLink]="['./transaction-details']"
+      routerLinkActive
+      #transactionDetails="routerLinkActive"
+      [active]="transactionDetails.isActive"
+      *mifosxHasPermission="'READ_SAVINGSACCOUNT'"
+    >
+      {{ 'labels.heading.Transaction Details' | translate }}
+    </a>
     @for (entityDatatable of entityDatatables; track entityDatatable) {
       <a
         mat-tab-link
