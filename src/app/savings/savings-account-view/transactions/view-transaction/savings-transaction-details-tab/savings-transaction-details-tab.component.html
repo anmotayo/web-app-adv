@@ -1,0 +1,31 @@
+<div class="container">
+  <mat-card>
+    <mat-card-content>
+      @if (loaded && rows.length === 0 && !documentPath) {
+        <p>{{ 'labels.text.No data found' | translate }}</p>
+      }
+      @if (rows.length > 0 || documentPath) {
+        <table class="details-table">
+          @for (row of rows; track row.label) {
+            <tr>
+              <th>{{ row.label }}</th>
+              <td>{{ row.value }}</td>
+            </tr>
+          }
+          @if (documentPath) {
+            <tr>
+              <th>Document</th>
+              <td>
+                @if (documentUrl) {
+                  <a [href]="documentUrl" target="_blank" rel="noopener noreferrer">{{ documentUrl }}</a>
+                } @else {
+                  {{ documentPath }}
+                }
+              </td>
+            </tr>
+          }
+        </table>
+      }
+    </mat-card-content>
+  </mat-card>
+</div>

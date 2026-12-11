@@ -117,6 +117,15 @@ export class SavingsService {
   }
 
   /**
+   * @param accountId Savings account Id.
+   * @param transactionId Savings transaction Id.
+   * @returns {Observable<any>} The transfer and channel details saved with the transaction.
+   */
+  getSavingsTransactionDetails(accountId: string, transactionId: string): Observable<any> {
+    return this.http.get(`/savingsaccounts/${accountId}/transactions/${transactionId}/details`);
+  }
+
+  /**
    * @param accountId account Id of savings account to get datatable for.
    * @param datatableName Data table name.
    * @returns {Observable<any>}
